@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if statement</title>
+</head>
+<body>
+    <label>enter your age:</label>
+    
+    <input type="Text" id="myText">
+    <button id="mySubmit">Submit</button>
+    <p id="resultElement"></p>
+    <script>
+     const mybutton=document.getElementById("mySubmit");
+      const text=document.getElementById("myText");
+      const result=document.getElementById("resultElement");
+      
+      let age;
+mybutton.onclick=function() {      
+    age=Number(text.value);
+      if(age>=100){
+        result.textContent="you are not allowed to view this site";
+
+      }
+      else if(age==0){
+        result.textContent="you are not born";
+
+      }
+      else if(age<=10){
+        result.textContent="you are a child";
+
+      }
+      else{
+        result.textContent="you are  allowed to view this site";
+
+      }
+}
+
+
+
+    </script>
+    
+</body>
+</html>
